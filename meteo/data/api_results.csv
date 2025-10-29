@@ -1,0 +1,7 @@
+﻿ville,pays,temperature,temperature_min,temperature_max,ressentie,humidite,pression,description,vent_vitesse,vent_direction,visibilite,lever_soleil,coucher_soleil
+Algiers,DZ,20.46,20.46,25.9,19.89,51,1015,nuageux,7.2,280,10000,1761112896,1761152561
+Oran,DZ,25.84,24.96,25.84,25.97,57,1017,poussière,13.38,270,10000,1761113706,1761153518
+Annaba,DZ,27.98,27.98,27.98,27.93,44,1013,partiellement nuageux,4.63,270,10000,1761111772,1761151417
+Constantine,DZ,23.67,23.67,23.67,23.37,49,1014,peu nuageux,3.6,290,10000,1761112010,1761151731
+Tamanrasset,DZ,28.95,28.95,28.95,27.34,15,1016,partiellement nuageux,2.06,110,10000,1761111447,1761152819
+Bejaia,DZ,26.6,26.6,26.6,26.6,44,1013,partiellement nuageux,3.6,280,10000,1761112406,1761152071
